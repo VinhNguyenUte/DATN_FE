@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Package manager logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+pnpm-debug.*
+
+# Native credentials & keystores
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# IDE & Editors
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+
+# OS Temporary Files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini

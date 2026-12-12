@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "FinAI Mobile",
+    "slug": "finai-mobile",
+    "scheme": ["finai-mobile", "com.apollok99.finaimobile"],
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#090d16",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#090d16"
+      },
+      "package": "com.apollok99.finaimobile"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-web-browser"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "6a22074e-f1c9-4849-bfb8-6782bceec79b"
+      }
+    }
+  }
+}
